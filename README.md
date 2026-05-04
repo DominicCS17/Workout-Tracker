@@ -100,6 +100,7 @@ Handles math calculations:
 - String input is collected with `Scanner`.
 - Workout records are parsed from text file lines using `split`.
 - String comparison and `contains` are used for exercise searching.
+- Character cleanup is used when saving workout names by replacing the file separator character.
 - Math is used to calculate total reps, calories burned, averages, and BMR.
 
 ### Arrays and Data Organization

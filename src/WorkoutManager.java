@@ -98,6 +98,7 @@ public class WorkoutManager {
             folder.mkdirs();
         }
 
+        // Each workout is written as one line so it can be loaded later.
         PrintWriter writer = new PrintWriter(new FileWriter(file));
 
         for (Workout workout : workouts) {
@@ -119,6 +120,7 @@ public class WorkoutManager {
         String line = reader.readLine();
         int lineNumber = 1;
 
+        // Read every saved line and skip blank or comment lines.
         while (line != null) {
             if (!line.trim().isEmpty() && !line.startsWith("#")) {
                 try {

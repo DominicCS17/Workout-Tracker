@@ -18,6 +18,7 @@ public class Main {
             int choice = readInt(input, "Choose an option: ", 1, 8);
             System.out.println();
 
+            // The menu uses conditionals to choose which project feature to run.
             if (choice == 1) {
                 addWorkout(input, manager);
             } else if (choice == 2) {
@@ -148,6 +149,7 @@ public class Main {
         int number = min - 1;
         boolean valid = false;
 
+        // This loop and try/catch keep the program running after invalid input.
         while (!valid) {
             System.out.print(prompt);
             String text = input.nextLine();

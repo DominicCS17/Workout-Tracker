@@ -41,6 +41,7 @@ public class Workout {
         return clean(exerciseName) + "|" + sets + "|" + reps + "|" + minutes + "|" + caloriesBurned;
     }
 
+    // Converts one saved text-file line back into a Workout object.
     public static Workout fromFileLine(String line) {
         String[] parts = line.split("\\|");
 

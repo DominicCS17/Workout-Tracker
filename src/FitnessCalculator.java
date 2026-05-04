@@ -4,6 +4,7 @@ public class FitnessCalculator {
     }
 
     public static double calculateBmr(String sex, double weightKg, double heightCm, int age) {
+        // Mifflin-St Jeor BMR formula before the sex-specific adjustment.
         double baseBmr = 10 * weightKg + 6.25 * heightCm - 5 * age;
 
         if (sex.equalsIgnoreCase("male") || sex.equalsIgnoreCase("m")) {
